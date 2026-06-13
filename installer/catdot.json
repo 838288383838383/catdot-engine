@@ -1,0 +1,39 @@
+{
+    "version": "0.1.0",
+    "description": "CatDot - A modern game engine (better than Godot)",
+    "homepage": "https://catdot.dev",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/catdot/catdot/releases/download/v0.1.0/CatDot-0.1.0-portable.zip",
+            "hash": "",
+            "bin": "CatDot.bat"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/catdot/catdot"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/catdot/catdot/releases/download/v$version/CatDot-$version-portable.zip"
+            }
+        }
+    },
+    "depends": [
+        "dotnet-sdk"
+    ],
+    "installer": {
+        "script": [
+            "Write-Host 'CatDot Engine v$version installed!' -ForegroundColor Green",
+            "Write-Host ''",
+            "Write-Host 'Run CatDot.Editor.exe to start the editor' -ForegroundColor Yellow",
+            "Write-Host 'Or use the catdot CLI from the bin directory' -ForegroundColor Yellow"
+        ]
+    },
+    "uninstaller": {
+        "script": [
+            "Write-Host 'CatDot has been uninstalled.' -ForegroundColor Yellow"
+        ]
+    }
+}

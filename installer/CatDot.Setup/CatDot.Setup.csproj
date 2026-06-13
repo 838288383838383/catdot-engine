@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <RootNamespace>CatDot.Setup</RootNamespace>
+    <AssemblyName>CatDot Setup</AssemblyName>
+    <Description>CatDot Installer</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Eto.Forms" Version="2.8.3" />
+    <PackageReference Include="Eto.Platform.Windows" Version="2.8.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\dist\catdot\**\*" CopyToOutputDirectory="PreserveNewest" LinkBase="app" />
+    <None Include="..\CatDot.Installer\bin\Release\netcoreapp3.1\CatDot.DependencyChecker.dll" CopyToOutputDirectory="PreserveNewest" Link="depchecker.dll" />
+    <None Include="..\dist\CatDot.bat" CopyToOutputDirectory="PreserveNewest" Link="CatDot.bat" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Sounds\*.mp3" />
+  </ItemGroup>
+</Project>

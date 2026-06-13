@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <RootNamespace>CatDot.Editor</RootNamespace>
+    <AssemblyName>CatDot.Editor</AssemblyName>
+    <Description>CatDot Editor - Visual game development environment</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Eto.Forms" Version="2.8.3" />
+    <PackageReference Include="Eto.Platform.Windows" Version="2.8.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CatDot.Core\CatDot.Core.csproj" />
+    <ProjectReference Include="..\CatDot.Rendering\CatDot.Rendering.csproj" />
+    <ProjectReference Include="..\CatDot.ECS\CatDot.ECS.csproj" />
+    <ProjectReference Include="..\CatDot.Scene\CatDot.Scene.csproj" />
+    <ProjectReference Include="..\CatDot.Scripting\CatDot.Scripting.csproj" />
+    <ProjectReference Include="..\CatDot.Scripting.Python\CatDot.Scripting.Python.csproj" />
+    <ProjectReference Include="..\CatDot.Scripting.Gleam\CatDot.Scripting.Gleam.csproj" />
+    <ProjectReference Include="..\CatDot.Scripting.Nim\CatDot.Scripting.Nim.csproj" />
+    <ProjectReference Include="..\CatDot.MCP\CatDot.MCP.csproj" />
+    <ProjectReference Include="..\CatDot.Discord\CatDot.Discord.csproj" />
+    <ProjectReference Include="..\CatDot.Importers\CatDot.Importers.csproj" />
+    <ProjectReference Include="..\CatDot.FileManager\CatDot.FileManager.csproj" />
+  </ItemGroup>
+</Project>

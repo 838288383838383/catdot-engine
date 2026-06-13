@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="CatDot.Sdk/0.1.0">
+  <PropertyGroup>
+    <Name>MyGame</Name>
+    <Version>0.1.0</Version>
+    <EngineVersion>0.1.0</EngineVersion>
+    <Description>A CatDot game project</Description>
+    <Author>Developer</Author>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Script Language="CSharp" />
+    <Script Language="Python" />
+    <Script Language="Gleam" />
+    <Script Language="Nim" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Scene Include="Scenes\Main.scene" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Texture Include="Textures\**\*.png" />
+    <Audio Include="Audio\**\*.wav" />
+    <Audio Include="Audio\**\*.mp3" />
+    <Script Include="Scripts\**\*.cs" />
+    <Script Include="Scripts\**\*.py" />
+    <Script Include="Scripts\**\*.gleam" />
+    <Script Include="Scripts\**\*.nim" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ExportConfig Include="Export\windows.json" />
+    <ExportConfig Include="Export\linux.json" />
+    <ExportConfig Include="Export\macos.json" />
+    <ExportConfig Include="Export\web.json" />
+  </ItemGroup>
+</Project>

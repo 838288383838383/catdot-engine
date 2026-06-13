@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <RootNamespace>CatDot.Scripting.Gleam</RootNamespace>
+    <AssemblyName>CatDot.Scripting.Gleam</AssemblyName>
+    <Description>CatDot Gleam Language Support</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CatDot.Scripting\CatDot.Scripting.csproj" />
+  </ItemGroup>
+</Project>

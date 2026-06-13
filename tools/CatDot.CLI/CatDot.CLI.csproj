@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <RootNamespace>CatDot.CLI</RootNamespace>
+    <AssemblyName>CatDot.CLI</AssemblyName>
+    <Description>CatDot CLI - Command line interface for CatDot engine</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\CatDot.Core\CatDot.Core.csproj" />
+    <ProjectReference Include="..\..\src\CatDot.Rendering\CatDot.Rendering.csproj" />
+    <ProjectReference Include="..\..\src\CatDot.Scripting\CatDot.Scripting.csproj" />
+    <ProjectReference Include="..\..\src\CatDot.Discord\CatDot.Discord.csproj" />
+    <ProjectReference Include="..\..\src\CatDot.Importers\CatDot.Importers.csproj" />
+    <ProjectReference Include="..\..\src\CatDot.FileManager\CatDot.FileManager.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <RootNamespace>CatDot.Rendering</RootNamespace>
+    <AssemblyName>CatDot.Rendering</AssemblyName>
+    <Description>CatDot Rendering Engine - OpenGL rendering backend</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CatDot.Core\CatDot.Core.csproj" />
+  </ItemGroup>
+</Project>

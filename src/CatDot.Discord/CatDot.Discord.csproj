@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <RootNamespace>CatDot.Discord</RootNamespace>
+    <AssemblyName>CatDot.Discord</AssemblyName>
+    <Description>CatDot Discord SDK Integration</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DiscordRichPresence" Version="1.2.1.24" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CatDot.Core\CatDot.Core.csproj" />
+  </ItemGroup>
+</Project>

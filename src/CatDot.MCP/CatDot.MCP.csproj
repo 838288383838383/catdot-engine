@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <RootNamespace>CatDot.MCP</RootNamespace>
+    <AssemblyName>CatDot.MCP</AssemblyName>
+    <Description>CatDot MCP (Model Context Protocol) Support</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Text.Json" Version="4.7.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CatDot.Core\CatDot.Core.csproj" />
+  </ItemGroup>
+</Project>

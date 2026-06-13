@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <RootNamespace>CatDot.Scene</RootNamespace>
+    <AssemblyName>CatDot.Scene</AssemblyName>
+    <Description>CatDot Scene Management System</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CatDot.Core\CatDot.Core.csproj" />
+    <ProjectReference Include="..\CatDot.ECS\CatDot.ECS.csproj" />
+  </ItemGroup>
+</Project>

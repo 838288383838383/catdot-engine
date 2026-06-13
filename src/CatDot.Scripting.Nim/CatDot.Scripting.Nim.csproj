@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <RootNamespace>CatDot.Scripting.Nim</RootNamespace>
+    <AssemblyName>CatDot.Scripting.Nim</AssemblyName>
+    <Description>CatDot Nim Language Support</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CatDot.Scripting\CatDot.Scripting.csproj" />
+  </ItemGroup>
+</Project>

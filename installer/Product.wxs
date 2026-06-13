@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="CatDot Engine"
+           Manufacturer="CatDot"
+           Version="0.1.0.0"
+           UpgradeCode="A1B2C3D4-E5F6-7890-ABCD-EF1234567890"
+           Scope="perMachine"
+           Compressed="yes">
+    <SummaryInformation Description="CatDot Game Engine Installer" />
+    <MajorUpgrade DowngradeErrorMessage="A newer version of CatDot is already installed." />
+    <Feature Id="Main">
+      <ComponentGroupRef Id="AppFiles" />
+      <ComponentRef Id="Shortcuts" />
+      <ComponentRef Id="DesktopShortcut" />
+      <ComponentGroupRef Id="Loc_cs" />
+      <ComponentGroupRef Id="Loc_de" />
+      <ComponentGroupRef Id="Loc_es" />
+      <ComponentGroupRef Id="Loc_fr" />
+      <ComponentGroupRef Id="Loc_it" />
+      <ComponentGroupRef Id="Loc_ja" />
+      <ComponentGroupRef Id="Loc_ko" />
+      <ComponentGroupRef Id="Loc_pl" />
+      <ComponentGroupRef Id="Loc_ptBR" />
+      <ComponentGroupRef Id="Loc_ru" />
+      <ComponentGroupRef Id="Loc_tr" />
+      <ComponentGroupRef Id="Loc_zhHans" />
+      <ComponentGroupRef Id="Loc_zhHant" />
+    </Feature>
+    <StandardDirectory Id="ProgramFilesFolder">
+      <Directory Id="INSTALLFOLDER" Name="CatDot" />
+    </StandardDirectory>
+    <StandardDirectory Id="ProgramMenuFolder">
+      <Directory Id="ShortcutsMenu" Name="CatDot" />
+    </StandardDirectory>
+    <StandardDirectory Id="DesktopFolder">
+      <Directory Id="DesktopDir" />
+    </StandardDirectory>
+  </Package>
+
+  <Fragment>
+    <StandardDirectory Id="ProgramFilesFolder">
+      <Directory Id="INSTALLFOLDER2" Name="CatDot">
+        <Directory Id="Loc_cs" Name="cs" />
+        <Directory Id="Loc_de" Name="de" />
+        <Directory Id="Loc_es" Name="es" />
+        <Directory Id="Loc_fr" Name="fr" />
+        <Directory Id="Loc_it" Name="it" />
+        <Directory Id="Loc_ja" Name="ja" />
+        <Directory Id="Loc_ko" Name="ko" />
+        <Directory Id="Loc_pl" Name="pl" />
+        <Directory Id="Loc_ptBR" Name="pt-BR" />
+        <Directory Id="Loc_ru" Name="ru" />
+        <Directory Id="Loc_tr" Name="tr" />
+        <Directory Id="Loc_zhHans" Name="zh-Hans" />
+        <Directory Id="Loc_zhHant" Name="zh-Hant" />
+      </Directory>
+    </StandardDirectory>
+  </Fragment>
+
+  <Fragment>
+    <ComponentGroup Id="AppFiles" Directory="INSTALLFOLDER2">
+      <Files Include="$(var.BuildOutput)\*.*" />
+    </ComponentGroup>
+    <ComponentGroup Id="Loc_cs" Directory="Loc_cs">
+      <Files Include="$(var.BuildOutput)\cs\*.dll" />
+    </ComponentGroup>
+    <ComponentGroup Id="Loc_de" Directory="Loc_de">
+      <Files Include="$(var.BuildOutput)\de\*.dll" />
+    </ComponentGroup>
+    <ComponentGroup Id="Loc_es" Directory="Loc_es">
+      <Files Include="$(var.BuildOutput)\es\*.dll" />
+    </ComponentGroup>
+    <ComponentGroup Id="Loc_fr" Directory="Loc_fr">
+      <Files Include="$(var.BuildOutput)\fr\*.dll" />
+    </ComponentGroup>
+    <ComponentGroup Id="Loc_it" Directory="Loc_it">
+      <Files Include="$(var.BuildOutput)\it\*.dll" />
+    </ComponentGroup>
+    <ComponentGroup Id="Loc_ja" Directory="Loc_ja">
+      <Files Include="$(var.BuildOutput)\ja\*.dll" />
+    </ComponentGroup>
+    <ComponentGroup Id="Loc_ko" Directory="Loc_ko">
+      <Files Include="$(var.BuildOutput)\ko\*.dll" />
+    </ComponentGroup>
+    <ComponentGroup Id="Loc_pl" Directory="Loc_pl">
+      <Files Include="$(var.BuildOutput)\pl\*.dll" />
+    </ComponentGroup>
+    <ComponentGroup Id="Loc_ptBR" Directory="Loc_ptBR">
+      <Files Include="$(var.BuildOutput)\pt-BR\*.dll" />
+    </ComponentGroup>
+    <ComponentGroup Id="Loc_ru" Directory="Loc_ru">
+      <Files Include="$(var.BuildOutput)\ru\*.dll" />
+    </ComponentGroup>
+    <ComponentGroup Id="Loc_tr" Directory="Loc_tr">
+      <Files Include="$(var.BuildOutput)\tr\*.dll" />
+    </ComponentGroup>
+    <ComponentGroup Id="Loc_zhHans" Directory="Loc_zhHans">
+      <Files Include="$(var.BuildOutput)\zh-Hans\*.dll" />
+    </ComponentGroup>
+    <ComponentGroup Id="Loc_zhHant" Directory="Loc_zhHant">
+      <Files Include="$(var.BuildOutput)\zh-Hant\*.dll" />
+    </ComponentGroup>
+  </Fragment>
+
+  <Fragment>
+    <Component Id="Shortcuts" Directory="ShortcutsMenu" Guid="A1B2C3D4-E5F6-7890-ABCD-EF1234567001">
+      <Shortcut Id="StartMenuEditor"
+                Name="CatDot Editor"
+                Description="Launch CatDot Editor"
+                Target="[INSTALLFOLDER2]CatDot.Editor.exe"
+                WorkingDirectory="INSTALLFOLDER2" />
+      <Shortcut Id="StartMenuCLI"
+                Name="CatDot CLI"
+                Description="CatDot Command Line"
+                Target="[INSTALLFOLDER2]CatDot.CLI.exe"
+                WorkingDirectory="INSTALLFOLDER2" />
+      <Shortcut Id="StartMenuUninstall"
+                Name="Uninstall CatDot"
+                Description="Uninstall CatDot Engine"
+                Target="[SystemFolder]msiexec.exe"
+                Arguments="/x [ProductCode]" />
+      <RegistryValue Root="HKCU" Key="Software\CatDot\CatDot" Name="installed" Type="integer" Value="1" KeyPath="yes" />
+    </Component>
+    <Component Id="DesktopShortcut" Directory="DesktopDir" Guid="A1B2C3D4-E5F6-7890-ABCD-EF1234567002">
+      <Shortcut Id="DesktopEditor"
+                Name="CatDot Editor"
+                Description="Launch CatDot Editor"
+                Target="[INSTALLFOLDER2]CatDot.Editor.exe"
+                WorkingDirectory="INSTALLFOLDER2" />
+      <RegistryValue Root="HKCU" Key="Software\CatDot\CatDot" Name="desktop" Type="integer" Value="1" KeyPath="yes" />
+    </Component>
+  </Fragment>
+</Wix>

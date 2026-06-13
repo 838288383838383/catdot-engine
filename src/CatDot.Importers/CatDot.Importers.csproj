@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <RootNamespace>CatDot.Importers</RootNamespace>
+    <AssemblyName>CatDot.Importers</AssemblyName>
+    <Description>CatDot Godot Project Importer</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="12.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CatDot.Core\CatDot.Core.csproj" />
+    <ProjectReference Include="..\CatDot.ECS\CatDot.ECS.csproj" />
+    <ProjectReference Include="..\CatDot.Scene\CatDot.Scene.csproj" />
+  </ItemGroup>
+</Project>

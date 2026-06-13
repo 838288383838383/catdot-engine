@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <RootNamespace>CatDot.ECS</RootNamespace>
+    <AssemblyName>CatDot.ECS</AssemblyName>
+    <Description>CatDot Entity Component System</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CatDot.Core\CatDot.Core.csproj" />
+  </ItemGroup>
+</Project>
