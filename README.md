@@ -57,4 +57,4 @@ installer/
 
 ## License
 
-MIT | Apache 2.0 - (c) osami corp
+MIT | Apache 2.0 - © osami corp
